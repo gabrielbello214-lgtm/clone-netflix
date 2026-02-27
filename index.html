@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+   <link rel="icon" type="image/png"
+href="https://cdn-icons-png.flaticon.com/512/732/732228.png">
+    <link rel="stylesheet" href="stlyle.css">
+</head>
+<body>
+    <header class="navbar">
+        <img class="logo"  src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix logo">
+        <button class="sign-in-btn">Sign In</button>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>filmes, séries de TV e muito mais ilimitados</h1>
+            <p>começa em R$2,99 Cancela a qualquer momento</p>
+            <p>pronto para assistir? Insira seu e-mail para criar ou reiniciar sua assinatura</p>
+            <div class="hero-input">
+                    <input type="email" placeholder=" endereço de email">
+                    <button class="btn">começar</button>
+                </div>
+        </div>
+    </section>
+    
+
+    <main id="categorias"></main>
+
+    <div class="modal" id="moviemodal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closemodal()">&times;</span>
+            <h2 id="modaltitulo"> filme Título</h2>
+            <p id="modaldesc"> descrições de filmes vão aqui...</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>pronto para assistir? insira seu e-mail para criar ou reiniciar sua assinatura</h2>
+        <div class="email-form">
+        <input type="email" placeholder="endereço de email">
+        <button>começar</button>
+    </div>
+
+
+    <div class="footer">
+        <a href="#"> perguntas? Contato us.</a>
+        <div class="footter-columns">
+            <div class="footter-columns">
+                <a href="#">FAQ</a>
+                <a href="#">relações com investidores</a>
+                 <a href="#">relações com investidores</a>
+                  <a href="#">privacidade</a>
+                 <a href="#">teste de velocidade</a>
+            </div>
+            <div class="footter-columns">
+                <a href="#">central de ajuda</a>
+                <a href="#">Jobs</a>
+                 <a href="#">preferências de cookies</a>
+                 <a href="#">avisos legais</a>
+            </div>
+            <div class="footter-columns">
+                <a href="#">Conta</a>
+                <a href="#">formas de assistir</a>
+                <a href="#">informações corporativas</a>
+                <a href="#">apenas na Netflix</a>
+            </div>
+            <div class="seleção-de-idioma">
+                <label>
+                    <select>
+                        <option>Portugues</option>
+                        <option>English</option>
+                        <option>Espanol</option>
+                    </select>
+                </label>
+
+            </div>
+             </div> 
+              </div>
+</body>
+</html>
